@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+section {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.profile {
+    background-color: #f1f8ff;
+}
+
+.skills {
+    background-color: #fff3cd;
+}
+
+.experience {
+    background-color: #e2f7e1;
+}
+
+.contact {
+    background-color: #fde2e4;
+}
+
+h2 {
+    color: #444;
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style-type: square;
+}
+
+li {
+    padding: 5px 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    color: white;
+    border-radius: 10px;
+}
